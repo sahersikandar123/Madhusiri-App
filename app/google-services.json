@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "85072775827",
+    "project_id": "madhu-siri-8b5ee",
+    "storage_bucket": "madhu-siri-8b5ee.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:85072775827:android:e69b20afad8a6acc24db66",
+        "android_client_info": {
+          "package_name": "com.example.madhu_siri"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7vZZlw4J4581R1aI8z2DE3R1tcrSY1cM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
